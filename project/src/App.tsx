@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import type { GameState, Screen, Quote } from '@/types';
 import { getInitialGameState, setBestScore } from '@/lib/game';
 import { StartScreen } from '@/screens/StartScreen';
@@ -209,6 +210,8 @@ function App() {
           onMenu={handleMpLeave}
         />
       )}
+
+      <Analytics />
     </>
   );
 }

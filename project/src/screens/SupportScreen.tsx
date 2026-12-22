@@ -100,8 +100,7 @@ export function SupportScreen({ onBack }: SupportScreenProps) {
 <p className="mt-3 text-sm leading-relaxed text-gray-600">
   Si te gustó el juego y querés apoyar, cualquier aporte ayuda
   a pagar los dominios, mantener los juegos online y seguir
-  creando nuevos proyectos. Prefiero no poner anuncios para
-  que puedas jugar sin interrupciones, así que tu apoyo
+  creando nuevos proyectos. Tu apoyo
   significa mucho. ¡Gracias por bancar estas ideas!
 </p>
 
